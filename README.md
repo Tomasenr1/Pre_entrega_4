@@ -137,3 +137,7 @@ python -m pytest -q
   ancho en una línea (`df.pivot_table(index="fecha", columns="serie_id", values="valor")`).
 - **Limpieza**: se descartan los campos del JSON que no aportan (metadatos de catálogo, URLs de descarga),
   se tipan fecha y valor, se eliminan filas sin dato y duplicados por la clave `(fuente, serie_id, fecha)`.
+
+## Autor
+
+Tomás Enrique Rotllant ([@Tomasenr1](https://github.com/Tomasenr1)), Data Science II, Coderhouse.

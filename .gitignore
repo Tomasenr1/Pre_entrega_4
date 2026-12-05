@@ -1,0 +1,24 @@
+# Variables de entorno y secretos (nunca se suben)
+.env
+.env.*
+!.env.example
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDEs y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Documentos internos (no forman parte de la entrega)
+*.docx
+~$*
